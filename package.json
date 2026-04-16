@@ -1,0 +1,25 @@
+{
+  "name": "nexus-ai",
+  "version": "1.0.0",
+  "description": "Nexus AI - Plataforma digital de nueva generación con IA, productividad, comunidad y automatización",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["ai", "productivity", "community", "automation", "firebase", "saas"],
+  "author": "Nexus AI Team",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0",
+    "firebase": "^10.7.0",
+    "framer-motion": "^10.16.0",
+    "lucide-react": "^0.294.0",
+    "zustand": "^4.4.0",
+    "axios": "^1.6.0",
+    "date-fns": "^3.0.0"
+  }
+}
